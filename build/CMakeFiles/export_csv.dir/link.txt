@@ -1,1 +1,0 @@
-/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/export_csv.dir/tools/export_csv.cpp.o -o export_csv   -L/opt/homebrew/lib  -Wl,-rpath,/opt/homebrew/lib libstorage_lib.a -lrocksdb -lzstd -lsnappy -llz4

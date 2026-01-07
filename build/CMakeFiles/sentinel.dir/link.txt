@@ -1,1 +1,0 @@
-/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/sentinel.dir/src/main.cpp.o CMakeFiles/sentinel.dir/src/inference.cpp.o -o sentinel   -L/opt/homebrew/lib  -Wl,-rpath,/opt/homebrew/lib libstorage_lib.a -lrocksdb -lonnxruntime -lzstd -lsnappy -llz4
